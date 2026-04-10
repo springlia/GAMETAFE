@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   drinkName: "\uC544\uC774\uC2A4 \uACFC\uC77C \uB77C\uB5BC"
   ingredients: 030000000400000007000000
+  sprite: {fileID: 4370499709837329680, guid: b07c077d80562e940a0cdc1160f64a70, type: 3}

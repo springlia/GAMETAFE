@@ -6,4 +6,5 @@ public class RecipeSO : ScriptableObject
 {
     public string drinkName;
     public List<IngredientType> ingredients;
+    public Sprite sprite;
 }
