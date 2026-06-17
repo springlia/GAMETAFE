@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: Matcha Latte
   m_EditorClassIdentifier: 
   drinkName: "\uB9D0\uCC28 \uB77C\uB5BC"
-  ingredients: 01000000040000000e000000
-  sprite: {fileID: -2540109831877914799, guid: ef4fe27a2826b8542929d5e2c14c5525, type: 3}
+  ingredients: 040000000e000000
+  sprite: {fileID: -5085923307282675334, guid: 49e02cc92a20865468a0c4b14d854fed, type: 3}
