@@ -1,10 +1,17 @@
 using UnityEngine;
 
+public enum CustomerType
+{
+    Normal,     // 일반 손님
+    Special     // 특별 손님 (고민 대화 + 게이지)
+}
+
 [CreateAssetMenu(fileName = "New Customer", menuName = "Cafe/Customer")]
 public class CustomerSO : ScriptableObject
 {
     public string customerName;
     public Sprite customerSprite;
+    public CustomerType customerType = CustomerType.Normal;
 
     public RecipeSO orderDrink;
     public RecipeSO[] possibleDrinks;

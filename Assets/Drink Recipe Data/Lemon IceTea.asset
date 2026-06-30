@@ -10,8 +10,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d2639cb655c15864aa08c036cb99cdf6, type: 3}
-  m_Name: Peach Ade
+  m_Name: Lemon IceTea
   m_EditorClassIdentifier: 
-  drinkName: "\uBCF5\uC22D\uC544 \uC5D0\uC774\uB4DC"
-  ingredients: 030000000500000008000000
-  sprite: {fileID: -6134798037845572188, guid: 49e02cc92a20865468a0c4b14d854fed, type: 3}
+  drinkName: "\uB808\uBAAC \uC544\uC774\uC2A4\uD2F0"
+  ingredients: 030000000200000009000000
+  sprite: {fileID: 3842058142793185935, guid: 49e02cc92a20865468a0c4b14d854fed, type: 3}

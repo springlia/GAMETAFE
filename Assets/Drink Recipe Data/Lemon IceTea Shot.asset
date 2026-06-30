@@ -10,8 +10,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d2639cb655c15864aa08c036cb99cdf6, type: 3}
-  m_Name: Lemon Ade Shot
+  m_Name: Lemon IceTea Shot
   m_EditorClassIdentifier: 
-  drinkName: "\uB808\uBAAC \uC5D0\uC774\uB4DC \uC0F7\uCD94\uAC00"
-  ingredients: 01000000030000000500000009000000
+  drinkName: "\uB808\uBAAC \uC544\uC774\uC2A4\uD2F0 \uC0F7\uCD94\uAC00"
+  ingredients: 01000000030000000200000009000000
   sprite: {fileID: 2724825495408783693, guid: 49e02cc92a20865468a0c4b14d854fed, type: 3}
