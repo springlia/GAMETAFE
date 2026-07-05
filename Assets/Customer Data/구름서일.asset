@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: "\uAD6C\uB984\uC11C\uC77C"
   m_EditorClassIdentifier: 
   customerName: "\uAD6C\uB984,\uC11C\uC77C"
-  customerSprite: {fileID: 0}
+  customerSprite: {fileID: 1827242873874623186, guid: 07e7e1f40ea734a47adb733255ed9952, type: 3}
   customerType: 1
   orderDrink: {fileID: 0}
   possibleDrinks: []

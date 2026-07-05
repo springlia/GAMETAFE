@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 332197552e6606445a26794a7fa4ad58, type: 3}
   m_Name: "\uB0AD\uB9CC"
   m_EditorClassIdentifier: 
-  customerName: "\uB0AD\uB9CC"
-  customerSprite: {fileID: 0}
+  customerName: "\uAE40\uB0AD\uB9CC"
+  customerSprite: {fileID: 8981190641686709050, guid: 48ebd1c56c273ac4bb16b3686d5cf99c, type: 3}
   customerType: 1
   orderDrink: {fileID: 0}
   possibleDrinks:

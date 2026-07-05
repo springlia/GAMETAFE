@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: "\uAE40\uCC48\uC7742"
   m_EditorClassIdentifier: 
   customerName: "\uAE40\uCC48\uC774"
-  customerSprite: {fileID: 0}
+  customerSprite: {fileID: -4742513671837801099, guid: 6a67c67a44ee4c042887b693e7dca242, type: 3}
   customerType: 1
   orderDrink: {fileID: 0}
   possibleDrinks:
