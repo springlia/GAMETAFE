@@ -71,6 +71,9 @@ public class DayManager : MonoBehaviour
         if (!isShopOpen)
         {
             OpenShop();
+
+            // 튜토리얼: 팻말 클릭 알림 (Hall_OpenSign -> Hall_CustomerArrived로 진행)
+            TutorialManager.instance?.OnSignClicked();
         }
         else
         {

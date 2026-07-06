@@ -20,6 +20,26 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 7fccef0aa4d420946a79681d17bd1f35, type: 2}
   satisfaction: 0
   orderLines: []
+  script:
+  - customerLine: "\uC548\uB155\uD558\uC138\uC694!"
+    customerExpression: {fileID: 0}
+    choiceA: "\uC5B4\uC720, \uC529\uC529\uD558\uB124."
+    choiceB: "\uC624\uB79C\uB9CC\uC774\uC5D0\uC694!"
+    endsWithOrder: 0
+  - customerLine: "\uC694\uC998 \uC878\uC5C5\uBC18\uC774\uB77C \uC815\uC2E0\uC774
+      \uD558\uB098\uB3C4 \uC5C6\uC5B4\uC694."
+    customerExpression: {fileID: 0}
+    choiceA: "\uC878\uC5C5\uC774 \uCF54 \uC55E\uC774\uB124\uC694!"
+    choiceB: "\uD654\uC774\uD305! \uD798\uB0B4\uC694!"
+    endsWithOrder: 0
+  - customerLine: "\uB124! \uC5BC\uB978 \uC878\uC5C5\uD558\uACE0 \uC88B\uC740 \uC720\uD29C\uBC84
+      \uD3B8\uC9D1\uC790\uB85C \uB4E4\uC5B4\uAC00\uACE0 \uC2F6\uB124\uC694. \uADF8\uB7FC,
+      \uBCF5\uC22D\uC544 \uC544\uC774\uC2A4\uD2F0 \uC0F7 \uCD94\uAC00\uC694!"
+    customerExpression: {fileID: 0}
+    choiceA: "\uC878\uC5C5 \uD654\uC774\uD305! \uC5B4\uC11C \uB9CC\uB4E4\uC5B4\uB4DC\uB9B4\uAC8C\uC694!"
+    choiceB: "\uC751\uC6D0\uD558\uACE0 \uC788\uC744\uAC8C\uC694! \uBCF5\uC22D\uC544
+      \uC544\uC774\uC2A4\uD2F0 \uC0F7\uCD94\uAC00 \uB098\uAC11\uB2C8\uB2E4~!"
+    endsWithOrder: 0
   successLine: 
   failLine: 
   wrongDrinkLine: 

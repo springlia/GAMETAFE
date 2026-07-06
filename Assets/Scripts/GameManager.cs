@@ -42,21 +42,21 @@ public class GameManager : MonoBehaviour
     private CustomerSO currentCustomer;
     private RecipeSO currentDrink;
 
-    //³¯Â¥
+    //ë‚ ì§œ
     public int nowYear = 2020;
-    public string nowSeason = "º½";
+    public string nowSeason = "ë´„";
 
 
-    //Ä«¸Ş¶ó À§Ä¡
+    //ì¹´ë©”ë¼ ìœ„ì¹˜
     [SerializeField] Camera cam;
     public Vector3 kitchenPos;
     public Vector3 hallPos;
 
-    //UI ±×·ì
+    //UI ê·¸ë£¹
     [SerializeField] GameObject kitchenUIs;
     [SerializeField] GameObject hallUIs;
 
-    //È£°¨µµ
+    //í˜¸ê°ë„
     [SerializeField] float maxPatienceTime = 60f;
 
     private float currentPatience;
@@ -93,12 +93,12 @@ public class GameManager : MonoBehaviour
         customerAffinity = Mathf.Clamp01(customerAffinity);
 
         patienceSlider.value = customerAffinity;
-        // µğ¹ö±× È®ÀÎ¿ë
+        // ë””ë²„ê·¸ í™•ì¸ìš©
         // Debug.Log(customerAffinity);
 
         if (customerAffinity <= 0)
         {
-            Debug.Log("½Ã°£ ¾Æ¿ô");
+            Debug.Log("ì‹œê°„ ì•„ì›ƒ");
 
             // Report time-over penalty and end this customer's turn
             if (SatisfactionManager.instance != null)
@@ -110,7 +110,7 @@ public class GameManager : MonoBehaviour
 
     public void AddIngredient(IngredientType type, Sprite sprite)
     {
-        // Æ©Åä¸®¾ó Áß Çã¿ëµÇ´Â À¯ÇüÀÌ ¾Æ´Ñ °æ¿ì Àç·á ¼±ÅÃ Â÷´Ü
+        // íŠœí† ë¦¬ì–¼ ì¤‘ í—ˆìš©ë˜ëŠ” ìœ í˜•ì´ ì•„ë‹Œ ê²½ìš° ì¬ë£Œ ì„ íƒ ì°¨ë‹¨
         if (TutorialManager.instance != null &&
             TutorialManager.instance.IsTutorialActive &&
             !TutorialManager.instance.IsIngredientAllowed(type))
@@ -121,17 +121,17 @@ public class GameManager : MonoBehaviour
 
         if (selectedIngredients.Count >= 4)
         {
-            Debug.Log("´õ ³ÖÀ¸¸é ÄÚµå¸ÀµÇ°í¸»°Å¾ß");
+            Debug.Log("ë” ë„£ìœ¼ë©´ ì½”ë“œë§›ë˜ê³ ë§ê±°ì•¼");
             return;
         }
         ingredientses[selectedIngredients.Count].sprite = sprite;
 
         selectedIngredients.Add(type);
 
-        // ¾Ë¸² Æ©Åä¸®¾ó
+        // ì•Œë¦¼ íŠœí† ë¦¬ì–¼
         TutorialManager.instance?.OnIngredientAdded(type, selectedIngredients.Count);
 
-        Debug.Log("ÇöÀç ¼±ÅÃ : " + string.Join(", ", selectedIngredients));
+        Debug.Log("í˜„ì¬ ì„ íƒ : " + string.Join(", ", selectedIngredients));
     }
     
     public void OnClickCheckRecipe()
@@ -182,7 +182,7 @@ public class GameManager : MonoBehaviour
             ingredientses[i].sprite = null;
         }
         
-        Debug.Log("Áö³ª°¡´ø ¿î¿ì°¡ ³²Àº Àç·á¸¦ ¸Ô¾îÁÖ¾ú´Ù.");
+        Debug.Log("ì§€ë‚˜ê°€ë˜ ìš´ìš°ê°€ ë‚¨ì€ ì¬ë£Œë¥¼ ë¨¹ì–´ì£¼ì—ˆë‹¤.");
         
     }
 
@@ -193,34 +193,46 @@ public class GameManager : MonoBehaviour
         currentDrink = null;
     }
 
-    // DayManager°¡ ¿À´Ã ´ÙÀ½ °í°´À» ÀÎ°èÇÒ ¶§ È£ÃâÇÕ´Ï´Ù
-    // (Æ¯º° °í°´Àº Á¤ÇØÁø ¼ø¼­´ë·Î ³ªÅ¸³ª°í, ÀÏ¹İ °í°´Àº ¼ö¿µÀå¿¡¼­ ²ø¾î¿É´Ï´Ù)
+    // DayManagerê°€ ì˜¤ëŠ˜ ë‹¤ìŒ ê³ ê°ì„ ì¸ê³„í•  ë•Œ í˜¸ì¶œí•©ë‹ˆë‹¤
+    // (íŠ¹ë³„ ê³ ê°ì€ ì •í•´ì§„ ìˆœì„œëŒ€ë¡œ ë‚˜íƒ€ë‚˜ê³ , ì¼ë°˜ ê³ ê°ì€ ìˆ˜ì˜ì¥ì—ì„œ ëŒì–´ì˜µë‹ˆë‹¤)
     public void SetCurrentCustomer(CustomerSO customer)
     {
         if (customer == null)
         {
-            Debug.Log("¼Õ´Ô µ¥ÀÌÅÍ ¾øÀ½");
+            Debug.Log("ì†ë‹˜ ë°ì´í„° ì—†ìŒ");
             return;
         }
 
         currentCustomer = customer;
         currentCustomer.PickRandomDrink();
 
-        Debug.Log("ÇöÀç ¼Õ´Ô: " + currentCustomer.customerName);
-        Debug.Log("ÁÖ¹® À½·á: " + currentCustomer.orderDrink.drinkName);
-        Debug.Log("ÁÖ¹® ´ë»ç: " + currentCustomer.GetRandomOrderLine());
+        Debug.Log("í˜„ì¬ ì†ë‹˜: " + currentCustomer.customerName);
+        Debug.Log("ì£¼ë¬¸ ìŒë£Œ: " + currentCustomer.orderDrink.drinkName);
 
-        // UI hookup
-        // customerImage.sprite = currentCustomer.customerSprite;
-        // dialogueText.text = currentCustomer.GetRandomOrderLine();
+        // ëŒ€í™”(ëŒ€ì‚¬/í‘œì •/ì„ íƒì§€)ëŠ” DialogueManagerê°€ ì§„í–‰í•©ë‹ˆë‹¤.
+        // ëŒ€í™”ê°€ ëë‚˜ë©´ DialogueManagerê°€ OnDialogueFinished()ë¥¼ í˜¸ì¶œí•´ì„œ
+        // ê·¸ë•Œë¶€í„° ì¸ë‚´ì‹¬ íƒ€ì´ë¨¸ê°€ ì‹œì‘ë˜ê³  ì£¼ë°© ì´ë™ í™”ì‚´í‘œê°€ ë‚˜íƒ€ë‚©ë‹ˆë‹¤.
+        if (DialogueManager.instance != null)
+        {
+            DialogueManager.instance.StartDialogue(currentCustomer);
+        }
+        else
+        {
+            // DialogueManagerê°€ ì”¬ì— ì—†ì„ ê²½ìš°ë¥¼ ìœ„í•œ ì•ˆì „ì¥ì¹˜ (ê¸°ì¡´ ë™ì‘ ìœ ì§€)
+            Debug.LogWarning("DialogueManagerê°€ ì—†ìŠµë‹ˆë‹¤. ëŒ€ì‚¬ ì—†ì´ ë°”ë¡œ ì£¼ë¬¸ì„ ì‹œì‘í•©ë‹ˆë‹¤.");
+            OnDialogueFinished();
+        }
+    }
 
+    // DialogueManagerê°€ ì†ë‹˜ê³¼ì˜ ëŒ€í™”(ì£¼ë¬¸ í™•ì •)ë¥¼ ëëƒˆì„ ë•Œ í˜¸ì¶œí•©ë‹ˆë‹¤.
+    // ì—¬ê¸°ì„œë¶€í„° ì¸ë‚´ì‹¬ íƒ€ì´ë¨¸ê°€ ëŒê¸° ì‹œì‘í•©ë‹ˆë‹¤.
+    public void OnDialogueFinished()
+    {
         customerAffinity = 1f;
-
         currentPatience = maxPatienceTime;
-
         isCustomerWaiting = true;
 
-        // Ã¹ ¹øÂ° °í°´ÀÌ ³ªÅ¸³µÀ½À» ¾Ë¸®´Â Æ©Åä¸®¾ó
+        // ì²« ë²ˆì§¸ ê³ ê°ì´ ë‚˜íƒ€ë‚¬ìŒì„ ì•Œë¦¬ëŠ” íŠœí† ë¦¬ì–¼
         if (TutorialManager.instance != null &&
             (TutorialManager.instance.currentStep == TutorialStep.Hall_OpenSign ||
              TutorialManager.instance.currentStep == TutorialStep.Hall_CustomerArrived))
@@ -229,8 +241,8 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    // ·¹°Å½Ã ÁøÀÔ ÁöÁ¡: DayManager°¡ Á¸ÀçÇÏ´Â °æ¿ì ¿À´Ã ´ë±â¿­ÀÇ ´ÙÀ½ °í°´¿¡°Ô ¹®ÀÇÇÏ¼¼¿ä.
-    // ±×·¸Áö ¾ÊÀ¸¸é ÀüÃ¼ °í°´ Ç®¿¡¼­ ¹«ÀÛÀ§·Î ¼±ÅÃÇÏ´Â °ÍÀ¸·Î µ¹¾Æ°¡¼¼¿ä (ºü¸¥ Å×½ºÆ®¿¡ À¯¿ëÇÕ´Ï´Ù).
+    // ë ˆê±°ì‹œ ì§„ì… ì§€ì : DayManagerê°€ ì¡´ì¬í•˜ëŠ” ê²½ìš° ì˜¤ëŠ˜ ëŒ€ê¸°ì—´ì˜ ë‹¤ìŒ ê³ ê°ì—ê²Œ ë¬¸ì˜í•˜ì„¸ìš”.
+    // ê·¸ë ‡ì§€ ì•Šìœ¼ë©´ ì „ì²´ ê³ ê° í’€ì—ì„œ ë¬´ì‘ìœ„ë¡œ ì„ íƒí•˜ëŠ” ê²ƒìœ¼ë¡œ ëŒì•„ê°€ì„¸ìš” (ë¹ ë¥¸ í…ŒìŠ¤íŠ¸ì— ìœ ìš©í•©ë‹ˆë‹¤).
     public void PickRandomCustomer()
     {
         if (DayManager.instance != null)
@@ -241,47 +253,47 @@ public class GameManager : MonoBehaviour
 
         if (customers.Count == 0)
         {
-            Debug.Log("¼Õ´Ô µ¥ÀÌÅÍ ¾øÀ½");
+            Debug.Log("ì†ë‹˜ ë°ì´í„° ì—†ìŒ");
             return;
         }
 
         SetCurrentCustomer(customers[Random.Range(0, customers.Count)]);
     }
 
-    public void MoveToKitchen() //ºÎ¾ıÀ¸·Î ÀÌµ¿
+    public void MoveToKitchen() //ë¶€ì—Œìœ¼ë¡œ ì´ë™
     {
         cam.transform.position = kitchenPos;
 
-        //È¦ °ü·Ã UI ¼û±è
+        //í™€ ê´€ë ¨ UI ìˆ¨ê¹€
         hallUIs.SetActive(false);
 
-        //ÁÖ¹æ °ü·Ã UI º¸ÀÓ
+        //ì£¼ë°© ê´€ë ¨ UI ë³´ì„
         kitchenUIs.SetActive(true);
 
         TutorialManager.instance?.OnMovedToKitchen();
     }
 
-    public void MoveToHall() //È¦·Î ÀÌµ¿
+    public void MoveToHall() //í™€ë¡œ ì´ë™
     {
-        //Ä«¸Ş¶ó À§Ä¡ º¯°æ
+        //ì¹´ë©”ë¼ ìœ„ì¹˜ ë³€ê²½
         cam.transform.position = hallPos;
 
-        //ÁÖ¹æ °ü·Ã UI ¼û±è
+        //ì£¼ë°© ê´€ë ¨ UI ìˆ¨ê¹€
         kitchenUIs.SetActive(false);
 
-        //È¦ °ü·Ã UI º¸ÀÓ
+        //í™€ ê´€ë ¨ UI ë³´ì„
         hallUIs.SetActive(true);
 
         TutorialManager.instance?.OnMovedToHall();
     }
 
-    //ÁÖ¹® ¸Â´ÂÁö Ã¼Å©
+    //ì£¼ë¬¸ ë§ëŠ”ì§€ ì²´í¬
     public bool CheckCustomerOrder()
     {
 
         if (currentDrink == null)
         {
-            Debug.Log("À½·á Á¦ÀÛ ½ÇÆĞ");
+            Debug.Log("ìŒë£Œ ì œì‘ ì‹¤íŒ¨");
             return false;
         }
 
@@ -290,10 +302,10 @@ public class GameManager : MonoBehaviour
 
         if (currentDrink == currentCustomer.orderDrink)
         {
-            // ¼º°ø
+            // ì„±ê³µ
             Debug.Log(currentCustomer.successLine);
 
-            // ¸¸Á·µµ °ü¸®ÀÚ¿¡°Ô ¿Ã¹Ù¸¥ À½·á º¸°íÇÏ±â
+            // ë§Œì¡±ë„ ê´€ë¦¬ìì—ê²Œ ì˜¬ë°”ë¥¸ ìŒë£Œ ë³´ê³ í•˜ê¸°
             if (SatisfactionManager.instance != null)
                 SatisfactionManager.instance.ReportCorrectDrink(isSpecial, customerAffinity);
 
@@ -310,10 +322,10 @@ public class GameManager : MonoBehaviour
         }
         else
         {
-            //Æ²¸²
+            //í‹€ë¦¼
             Debug.Log(currentCustomer.wrongDrinkLine);
 
-            // ¸¸Á·µµ °ü¸®ÀÚ¿¡°Ô Àß¸øµÈ À½·á ½Å°íÇÏ±â
+            // ë§Œì¡±ë„ ê´€ë¦¬ìì—ê²Œ ì˜ëª»ëœ ìŒë£Œ ì‹ ê³ í•˜ê¸°
             if (SatisfactionManager.instance != null)
                 SatisfactionManager.instance.ReportWrongDrink();
 
@@ -332,7 +344,7 @@ public class GameManager : MonoBehaviour
 
         patienceSlider.value = 1f;
 
-        // ÀÌ °í°´ÀÌ ¼­ºñ½º¸¦ ¹Ş¾ÒÀ½À» DayManager¿¡ ¾Ë¸³´Ï´Ù(¼º°ø ¿©ºÎ)
+        // ì´ ê³ ê°ì´ ì„œë¹„ìŠ¤ë¥¼ ë°›ì•˜ìŒì„ DayManagerì— ì•Œë¦½ë‹ˆë‹¤(ì„±ê³µ ì—¬ë¶€)
         if (DayManager.instance != null)
             DayManager.instance.OnCustomerServed();
     }
