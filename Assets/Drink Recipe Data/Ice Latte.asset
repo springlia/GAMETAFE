@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2639cb655c15864aa08c036cb99cdf6, type: 3}
   m_Name: Ice Latte
   m_EditorClassIdentifier: 
-  drinkName: "\uC544\uC774\uC2A4 \uB77C\uB5BC \uCE74\uB77C\uBA5C\uCD94\uAC00"
+  drinkName: "\uC544\uC774\uC2A4 \uCE74\uD398 \uB77C\uB5BC"
   ingredients: 010000000300000004000000
   sprite: {fileID: -5030139060515994993, guid: 49e02cc92a20865468a0c4b14d854fed, type: 3}

@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 332197552e6606445a26794a7fa4ad58, type: 3}
+  m_Name: "\uB0AD\uB9CC2"
+  m_EditorClassIdentifier: 
+  customerName: "\uB0AD\uB9CC"
+  customerSprite: {fileID: 3070094268029009291, guid: 3c07d48dd4170c04fa98b0cf2929bc19, type: 3}
+  customerType: 1
+  orderDrink: {fileID: 11400000, guid: 2a108fda0c0df63468299beea72fea3d, type: 2}
+  possibleDrinks:
+  - {fileID: 11400000, guid: 2a108fda0c0df63468299beea72fea3d, type: 2}
+  satisfaction: 0
+  orderLines: []
+  script:
+  - customerLine: "\uC548\uB155\uD558\uC138\uC694!"
+    customerExpression: {fileID: -5618644352031437444, guid: 3c07d48dd4170c04fa98b0cf2929bc19, type: 3}
+    choiceA: "\uC624, \uC5B4\uC11C\uC624\uC138\uC694!"
+    endsWithOrder: 0
+  - customerLine: "\uC0AC\uC7A5\uB2D8, \uC800 \uD588\uC5B4\uC694! \uCDE8\uC5C5 \uD588\uC5B4\uC694!"
+    customerExpression: {fileID: -8644842823994732037, guid: 3c07d48dd4170c04fa98b0cf2929bc19, type: 3}
+    choiceA: "\uC640! \uC815\uB9D0 \uCD95\uD558\uB4DC\uB824\uC694!!"
+    endsWithOrder: 0
+  - customerLine: "\uAD1C\uCC2E\uC740 \uBD84\uB4E4\uB3C4 \uB9CE\uACE0, \uC77C\uC774
+      \uC27D\uC9C4 \uC54A\uC9C0\uB9CC\n\uC990\uAC81\uAC8C \uB2E4\uB2C8\uACE0 \uC788\uC5B4\uC694."
+    customerExpression: {fileID: 3070094268029009291, guid: 3c07d48dd4170c04fa98b0cf2929bc19, type: 3}
+    choiceA: "\uAE30\uC05C \uC18C\uC2DD \uC804\uD574\uC8FC\uC154\uC11C \uAC10\uC0AC\uD574\uC694."
+    endsWithOrder: 0
+  - customerLine: "\uADF8\uB54C \uC774\uACF3\uC5D0\uC11C \uB9C8\uC2E0 \uCEE4\uD53C\uC640
+      \uC0AC\uC7A5\uB2D8\uC758\n\uB530\uB73B\uD55C \uB9D0\uC774 \uC815\uB9D0 \uD070
+      \uD798\uC774 \uB410\uC5B4\uC694.\n\uC624\uB298\uB3C4 \uC544\uC774\uC2A4 \uC544\uBA54\uB9AC\uCE74\uB178
+      \uD55C \uC794\n\uBD80\uD0C1\uB4DC\uB9B4\uAC8C\uC694."
+    customerExpression: {fileID: -5618644352031437444, guid: 3c07d48dd4170c04fa98b0cf2929bc19, type: 3}
+    choiceA: 
+    endsWithOrder: 1
+  successLine:
+    text: "\uC774 \uC9D1 \uCEE4\uD53C\uB294 \uD56D\uC0C1 \uB9DB\uC788\uB294 \uAC83
+      \uAC19\uC544\uC694.\n\uC804 \uC794\uC5C5\uC774 \uC788\uC5B4\uC11C \uC774\uB9CC
+      \uAC00\uBCF4\uACA0\uC2B5\uB2C8\uB2E4.\n\uC548\uB155\uD788 \uACC4\uC138\uC694."
+    expression: {fileID: 0}
+  failLine:
+    text: 
+    expression: {fileID: 0}
+  wrongDrinkLine:
+    text: 
+    expression: {fileID: 0}
+  timeoutLine:
+    text: 
+    expression: {fileID: 0}

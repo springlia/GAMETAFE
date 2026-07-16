@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 332197552e6606445a26794a7fa4ad58, type: 3}
+  m_Name: "\uD2B9\uC218\uC190\uB2D89"
+  m_EditorClassIdentifier: 
+  customerName: "\uD2B9\uC218\uC190\uB2D89"
+  customerSprite: {fileID: -6003107518476424159, guid: 738f6a84f708b8a47b2bc6a4790d6209, type: 3}
+  customerType: 2
+  orderDrink: {fileID: 0}
+  possibleDrinks:
+  - {fileID: 11400000, guid: eee1e3eeebe451c438d00cf6cb5063ea, type: 2}
+  - {fileID: 11400000, guid: fbbfc776a4b746243b873fca1abe1589, type: 2}
+  - {fileID: 11400000, guid: 3aaed165d70a3c84485dac61f05a742d, type: 2}
+  - {fileID: 11400000, guid: 3af86a1058fab614b8fa2608bc572c26, type: 2}
+  - {fileID: 11400000, guid: 11fe731638fd03a43a3224e3f1b8138d, type: 2}
+  - {fileID: 11400000, guid: 299b7f6a69e946a4c96e74cbd5745331, type: 2}
+  - {fileID: 11400000, guid: 103731f42d01d6a4c8714fcaa210f1f4, type: 2}
+  - {fileID: 11400000, guid: df1c3df910250c447852e28d0530877f, type: 2}
+  - {fileID: 11400000, guid: 5747446fb1ece33429f2152cde6e4e42, type: 2}
+  - {fileID: 11400000, guid: cdb8e99c0bba5174986e2044b9b41e7f, type: 2}
+  - {fileID: 11400000, guid: 5775005841ef30741b1eec99e604b72f, type: 2}
+  - {fileID: 11400000, guid: 242fde44231bab84d9f6ec6afad36017, type: 2}
+  satisfaction: 100
+  orderLines:
+  - text: "\uC624\uB298\uC740 \uB530\uB73B\uD55C \uAC83\uB9CC \uB9C8\uC2DC\uACE0
+      \uC2F6\uC5B4\uC694"
+    expression: {fileID: -6003107518476424159, guid: 738f6a84f708b8a47b2bc6a4790d6209, type: 3}
+  script: []
+  successLine:
+    text: "\uC18D\uAE4C\uC9C0 \uB530\uB73B\uD574\uC9C0\uB294 \uAE30\uBD84\uC774\uC5D0\uC694."
+    expression: {fileID: 6442388545128878548, guid: 738f6a84f708b8a47b2bc6a4790d6209, type: 3}
+  failLine:
+    text: "\uC544 \uCC28\uAC70! \uC774 \uC2DC\uB824\uC6CC\uC694! \uC774\uAC8C \uBB50\uC5D0\uC694!"
+    expression: {fileID: -2106164829757890228, guid: 738f6a84f708b8a47b2bc6a4790d6209, type: 3}
+  wrongDrinkLine:
+    text: "\uADF8 \uB9D0\uADC0\uB97C \uBABB \uC54C\uC544\uB4E3\uB098?"
+    expression: {fileID: -1267761350345323628, guid: 738f6a84f708b8a47b2bc6a4790d6209, type: 3}
+  timeoutLine:
+    text: 
+    expression: {fileID: 0}

@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 332197552e6606445a26794a7fa4ad58, type: 3}
+  m_Name: "\uBD04\uB9AC\uC544"
+  m_EditorClassIdentifier: 
+  customerName: "\uBD04\uB9AC\uC544"
+  customerSprite: {fileID: -325084529, guid: 9fd20422cb370c14094a1ecb46160189, type: 3}
+  customerType: 1
+  orderDrink: {fileID: 11400000, guid: 7c83bf06faa078f49983e032aca5e6b0, type: 2}
+  possibleDrinks:
+  - {fileID: 11400000, guid: 7c83bf06faa078f49983e032aca5e6b0, type: 2}
+  satisfaction: 0
+  orderLines: []
+  script:
+  - customerLine: "\uC5EC\uAE30 \uC0C1\uB2F4 \uC5C4\uCCAD \uC798\uD574\uC900\uB2E4\uACE0\n\uC18C\uBB38\uB0AC\uC5B4\uC694.
+      2020\uB144 \uAF2D \uAC00\uC57C\uD560\n\uCE74\uD398\uB77C\uACE0 \uC18C\uBB38\uC774
+      \uC790\uC790\uD558\uB358\uB370\uC694?"
+    customerExpression: {fileID: -325084529, guid: 9fd20422cb370c14094a1ecb46160189, type: 3}
+    choiceA: "\uB124?"
+    endsWithOrder: 0
+  - customerLine: "\uC0AC\uC7A5\uB2D8 \uC5C4\uCCAD \uC608\uC058\uAC8C \uC0DD\uAE30\uC168\uB124\uC694.\n\uC81C
+      \uACE0\uBBFC \uC798\uB4E4\uC5B4\uC8FC\uC2DC\uACA0\uB2F9"
+    customerExpression: {fileID: 1448211279, guid: 9fd20422cb370c14094a1ecb46160189, type: 3}
+    choiceA: "\uAC10\uC0AC\uD569\uB2C8\uB2E4. \uB9D0\uD574\uBCF4\uC138\uC694."
+    endsWithOrder: 0
+  - customerLine: "\uC0AC\uC2E4 \uC88B\uC544\uD558\uB294 \uC0AC\uB78C\uC774 \uC788\uB294\uB370
+      \uC88B\uC544\uD558\uB294\n\uB9C8\uC74C\uC774 \uB108\uBB34 \uCEE4\uC838\uC11C
+      \uC81C \uC2A4\uC2A4\uB85C\uB97C\n\uAC09\uC544\uBA39\uAE30 \uC2DC\uC791\uD55C
+      \uAC83 \uAC19\uC544\uC694"
+    customerExpression: {fileID: 927191271, guid: 9fd20422cb370c14094a1ecb46160189, type: 3}
+    choiceA: "\uC5B4\uB5A4 \uC810\uC774 \uAC00\uC7A5 \uD798\uB4E0\uAC00\uC694?"
+    endsWithOrder: 0
+  - customerLine: "\uD558\uB8E8 \uC885\uC77C \uADF8 \uC0AC\uB78C \uC0DD\uAC01\uB9CC
+      \uD558\uACE0...\n\uC5F0\uB77D \uD558\uB098\uC5D0 \uAE30\uBD84\uC774 \uB2EC\uB77C\uC9C0\uACE0,\n\uB2F5\uC7A5\uC774
+      \uB2A6\uC73C\uBA74 \uBD88\uC548\uD574\uC694.\n\uADF8 \uC0AC\uB78C\uC774 \uC81C
+      \uD558\uB8E8\uB97C \uC88C\uC6B0\uD558\uB294 \uB290\uB08C..."
+    customerExpression: {fileID: 1201485723, guid: 9fd20422cb370c14094a1ecb46160189, type: 3}
+    choiceA: "\uB9CE\uC774 \uC9C0\uCE58\uC168\uACA0\uB124\uC694. \uB9C8\uC74C\uC774
+      \uB9CE\uC774 \uD754\uB4E4\uB9AC\uACE0 \uC788\uAD70\uC694."
+    endsWithOrder: 0
+  - customerLine: "\uB124. \uC88B\uC544\uD558\uB294 \uAC74 \uB9DE\uB294\uB370,\n\uC774\uAC8C
+      \uAC74\uAC15\uD55C \uAC10\uC815\uC778\uC9C0\uB3C4 \uBAA8\uB974\uACA0\uC5B4\uC694.\n\uC810\uC810
+      \uC81C \uC790\uC2E0\uC774 \uC0AC\uB77C\uC9C0\uB294 \uAE30\uBD84\uC774\uC5D0\uC694."
+    customerExpression: {fileID: 927191271, guid: 9fd20422cb370c14094a1ecb46160189, type: 3}
+    choiceA: "\uADF8 \uC0AC\uB78C \uB9D0\uACE0\uB3C4 \uB2F9\uC2E0\uC744 \uC6C3\uAC8C
+      \uB9CC\uB4E4\uB358 \uAC83\uC774 \uC788\uC5C8\uC744 \uD150\uB370\uC694."
+    endsWithOrder: 0
+  - customerLine: "\u2026 \uADF8\uB7EC\uACE0 \uBCF4\uB2C8 \uC694\uC998\uC740 \uC81C
+      \uCDE8\uBBF8\uB3C4,\n\uCE5C\uAD6C\uB4E4\uB3C4 \uB2E4 \uB4B7\uC804\uC774\uC5C8\uB124\uC694.\n\uC628\uD1B5
+      \uADF8 \uC0AC\uB78C \uC0DD\uAC01\uBFD0\uC774\uC5C8\uC5B4\uC694."
+    customerExpression: {fileID: 1201485723, guid: 9fd20422cb370c14094a1ecb46160189, type: 3}
+    choiceA: "\uC88B\uC544\uD558\uB294 \uB9C8\uC74C\uC744 \uC904\uC774\uB77C\uB294
+      \uB73B\uC740 \uC544\uB2C8\uC5D0\uC694. \uB2E4\uB9CC \uB2F9\uC2E0\uC758 \uC138\uC0C1\uC774
+      \uD55C \uC0AC\uB78C\uC73C\uB85C\uB9CC \uCC44\uC6CC\uC9C0\uC9C0 \uC54A\uC558\uC73C\uBA74
+      \uC88B\uACA0\uB124\uC694."
+    endsWithOrder: 0
+  - customerLine: "\uC5ED\uC2DC\u2026 \uC608\uC058\uC2E0\uB9CC\uD07C \uB9D0\uB3C4
+      \uC5C4\uCCAD\n\uC798\uD574\uC8FC\uC2DC\uB124\uC694! \uC88B\uC544\uD558\uB294
+      \uB9C8\uC74C\uC744\n\uC5C6\uC560\uC57C \uD55C\uB2E4\uACE0\uB9CC \uC0DD\uAC01\uD588\uB294\uB370\u2026"
+    customerExpression: {fileID: -325084529, guid: 9fd20422cb370c14094a1ecb46160189, type: 3}
+    choiceA: 
+    endsWithOrder: 0
+  - customerLine: "\uAC10\uC0AC\uD574\uC694! \uADF8\uB7FC \uC81C \uBBF8\uB798\uB97C
+      \uC704\uD574 \uC544\uC8FC\n\uB2EC\uB2EC\uD55C \uC544\uC774\uC2A4 \uB538\uAE30
+      \uB77C\uB5BC \uD558\uB098\n\uBD80\uD0C1\uB4DC\uB824\uC694!"
+    customerExpression: {fileID: -325084529, guid: 9fd20422cb370c14094a1ecb46160189, type: 3}
+    choiceA: 
+    endsWithOrder: 1
+  successLine:
+    text: "\uC751\uC6D0\uC774 \uB2F4\uAE34 \uC544\uC8FC \uB2EC\uB2EC\uD55C \uB538\uAE30\uB77C\uB5BC\uB124\uC694.\n\uAC10\uC0AC\uD574\uC694!\r\n"
+    expression: {fileID: 1448211279, guid: 9fd20422cb370c14094a1ecb46160189, type: 3}
+  failLine:
+    text: 
+    expression: {fileID: 0}
+  wrongDrinkLine:
+    text: 
+    expression: {fileID: 0}
+  timeoutLine:
+    text: 
+    expression: {fileID: 0}

@@ -32,7 +32,13 @@ public class DayDataSO : ScriptableObject
 
     public string GetDisplayLabel()
     {
-        return $"{yearIndex}년차 {SeasonToKorean(season)}";
+        return $"{GetCalendarYear()}년({yearIndex}년차) {SeasonToKorean(season)}";
+    }
+
+    // 1년차 -> 2020년, 2년차 -> 2021년, 3년차 -> 2022년
+    public int GetCalendarYear()
+    {
+        return 2019 + yearIndex;
     }
 
     public static string SeasonToKorean(Season s)

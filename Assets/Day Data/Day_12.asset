@@ -17,5 +17,6 @@ MonoBehaviour:
   normalCustomerCount: 0
   specialCustomers:
   - {fileID: 11400000, guid: 60794bb4768ac6548bd299b9cecfa001, type: 2}
-  unlockedIngredients: 
-  unlockedRecipes: []
+  unlockedIngredients: 10000000
+  unlockedRecipes:
+  - {fileID: 11400000, guid: 2ded46f7a6f3fda4e90985a395579c0e, type: 2}

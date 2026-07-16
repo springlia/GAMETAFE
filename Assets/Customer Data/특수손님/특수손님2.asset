@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 332197552e6606445a26794a7fa4ad58, type: 3}
+  m_Name: "\uD2B9\uC218\uC190\uB2D82"
+  m_EditorClassIdentifier: 
+  customerName: "\uD2B9\uC218\uC190\uB2D82"
+  customerSprite: {fileID: -5147355320001052054, guid: 8ae25c2414c6d1549909be55c98e687b, type: 3}
+  customerType: 2
+  orderDrink: {fileID: 0}
+  possibleDrinks:
+  - {fileID: 11400000, guid: 2a108fda0c0df63468299beea72fea3d, type: 2}
+  - {fileID: 11400000, guid: f4c3aeddd2414ca4c8edfc021c0c2ebc, type: 2}
+  - {fileID: 11400000, guid: 6be25d7a5c8b2d4409ed1454397f3f16, type: 2}
+  - {fileID: 11400000, guid: 6505f3ef1ff312a4bbee66e09a44f41e, type: 2}
+  - {fileID: 11400000, guid: 25150745c342f6a4d9a46b6b9ceaf299, type: 2}
+  - {fileID: 11400000, guid: c96cae26113ac3a449cbfbba4e3ae138, type: 2}
+  - {fileID: 11400000, guid: 4fa58906cac03b14fa2eb71f45e6d98b, type: 2}
+  - {fileID: 11400000, guid: 17f17298991208f4eb461350d55d7f4f, type: 2}
+  - {fileID: 11400000, guid: cc8e192831522eb44857066dd2b1200d, type: 2}
+  - {fileID: 11400000, guid: 5100aba219937eb4797631a8a83f48a8, type: 2}
+  - {fileID: 11400000, guid: 7c83bf06faa078f49983e032aca5e6b0, type: 2}
+  - {fileID: 11400000, guid: 54f48693b73e2ee4aa14b9bd86a889e3, type: 2}
+  - {fileID: 11400000, guid: e0b115448839e9a489dc79dc3e2213db, type: 2}
+  - {fileID: 11400000, guid: d3d456df0a9debe4e99006729a8e7c26, type: 2}
+  - {fileID: 11400000, guid: 08c004a86d39495419fdd18751b927f4, type: 2}
+  - {fileID: 11400000, guid: 5d037eaba6e4b7f4fbfa05ad5e1af03d, type: 2}
+  - {fileID: 11400000, guid: d5eaa9f1d9843974d9bf1fef3c1bc23e, type: 2}
+  - {fileID: 11400000, guid: 7fccef0aa4d420946a79681d17bd1f35, type: 2}
+  - {fileID: 11400000, guid: 4b7e047cd78d9354a8bd14ae02118194, type: 2}
+  - {fileID: 11400000, guid: d5be9c0dffefb9d439409955db22476f, type: 2}
+  - {fileID: 11400000, guid: 37cb73941b2c8da43ba0b9d3578a65a5, type: 2}
+  - {fileID: 11400000, guid: 086ecdae105040e43a348d28f9ebd69a, type: 2}
+  - {fileID: 11400000, guid: 4dfcec61ca2c178469b0e536e9b49fc8, type: 2}
+  - {fileID: 11400000, guid: 3b06db2e786f0d54db6525dd66b12dcd, type: 2}
+  satisfaction: 100
+  orderLines:
+  - text: "\uC548\uB155\uD558\uC138\uC694! \uB728\uAC70\uC6B4 \uAC70 \uB9C8\uC2DC\uB294
+      \uBC95\uC744 \uC78A\uC5B4\uBC84\uB838\uC2B5\uB2C8\uB2E4. \uC800\uB294 \uBB34\uC870\uAC74
+      \uCC28\uAC11\uAC8C, \uC544\uC774\uC2A4\uB85C \uBD80\uD0C1\uB4DC\uB824\uC694!"
+    expression: {fileID: -5147355320001052054, guid: 8ae25c2414c6d1549909be55c98e687b, type: 3}
+  script: []
+  successLine:
+    text: "\uC5ED\uC2DC \uC74C\uB8CC\uB294 \uC544\uC774\uC2A4\uC9C0! \uAC10\uC0AC\uD574\uC694!"
+    expression: {fileID: 5268062165697378341, guid: 8ae25c2414c6d1549909be55c98e687b, type: 3}
+  failLine:
+    text: "\uC544 \uB410\uC5B4\uC694!"
+    expression: {fileID: -6081356831877319964, guid: 8ae25c2414c6d1549909be55c98e687b, type: 3}
+  wrongDrinkLine:
+    text: "\uC544, \uB728\uAC70\uC6CC! \uC774\uAC78 \uC5B4\uB5BB\uAC8C \uB9C8\uC2DC\uB77C\uB294
+      \uAC70\uC57C\uC787!"
+    expression: {fileID: -655177896848560013, guid: 8ae25c2414c6d1549909be55c98e687b, type: 3}
+  timeoutLine:
+    text: 
+    expression: {fileID: 0}
